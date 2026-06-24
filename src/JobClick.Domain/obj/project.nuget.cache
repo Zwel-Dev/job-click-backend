@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "gl/yN5xGT8Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SBS\\Desktop\\project\\Job Click Portal\\Job-Click-Backend\\src\\JobClick.Domain\\JobClick.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SBS\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.14\\microsoft.netcore.app.ref.8.0.14.nupkg.sha512",
+    "C:\\Users\\SBS\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.14\\microsoft.windowsdesktop.app.ref.8.0.14.nupkg.sha512",
+    "C:\\Users\\SBS\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.14\\microsoft.aspnetcore.app.ref.8.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

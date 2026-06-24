@@ -1,0 +1,15 @@
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.csproj.AssemblyReference.cache
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.AssemblyInfoInputs.cache
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.AssemblyInfo.cs
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.csproj.CoreCompileInputs.cache
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\bin\Debug\net8.0\JobClick.Application.deps.json
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\bin\Debug\net8.0\JobClick.Application.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\bin\Debug\net8.0\JobClick.Application.pdb
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\bin\Debug\net8.0\JobClick.Domain.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\bin\Debug\net8.0\JobClick.Domain.pdb
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.5465494A.Up2Date
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\refint\JobClick.Application.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\JobClick.Application.pdb
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Application\obj\Debug\net8.0\ref\JobClick.Application.dll

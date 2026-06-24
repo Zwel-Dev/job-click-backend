@@ -1,0 +1,11 @@
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\bin\Debug\net8.0\JobClick.Domain.deps.json
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\bin\Debug\net8.0\JobClick.Domain.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\bin\Debug\net8.0\JobClick.Domain.pdb
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.AssemblyInfoInputs.cache
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.AssemblyInfo.cs
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.csproj.CoreCompileInputs.cache
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\refint\JobClick.Domain.dll
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\JobClick.Domain.pdb
+C:\Users\SBS\Desktop\project\Job Click Portal\Job-Click-Backend\src\JobClick.Domain\obj\Debug\net8.0\ref\JobClick.Domain.dll

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "WLVekskKZzLoeBti8wXoZSoOkyGyWowoucZE65+jyUg=",
+  "Source": "JobClick.Api",
+  "BasePath": "_content/JobClick.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
